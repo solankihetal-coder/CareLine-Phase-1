@@ -10,7 +10,7 @@ design, documentation and project management.
 - Figma design file
 - FigJam collaboration board
 - Google Drive research repository
-- Project documentation hub
+- Project documentation hub 
 - GitHub repository
 
 ## Tools Used
