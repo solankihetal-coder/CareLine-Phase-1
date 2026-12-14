@@ -2,37 +2,60 @@
 
 ## Objective
 
-Identify unclear requirements and prepare questions
-for client clarification.
+Understand the client's business requirements, identify
+unresolved requirements and prepare structured clarification
+questions before proceeding with research and design.
 
 ## Work Completed
 
-- Reviewed the available project brief.
-- Identified preliminary requirement gaps.
-- Prepared 15 client clarification questions.
-- Documented outstanding dependencies.
+- Reviewed the Business Requirements Document (BRD v1.0).
+- Reviewed the four-week appointment register.
+- Examined existing front-desk documentation.
+- Identified six explicit open points from Section 15.
+- Prepared nine additional clarification questions.
+- Mapped all 15 questions to their respective BRD sections.
+- Documented outstanding dependencies and decisions.
 
 ## Areas Covered
 
-- Business objectives
-- Appointment booking
+- Appointment booking and account requirements
 - Cancellation and rescheduling
-- Queue management
-- Front-desk operations
-- Acceptance criteria
+- Queue management and waiting time
+- Follow-up appointments
+- No-show management
+- Register data inconsistencies
+- Family member bookings
+- Doctor delay communication
+- Previous application adoption
+- Receptionist recruitment
+
+## Deliverables
+
+- Open Points & Client Clarifications document
+- BRD section-wise question mapping
+- Client clarification and submission record
 
 ## Pending Dependencies
 
-- Client-specific BRD
-- Supporting client documentation
-- Client communication access
+- Client confirmation of unresolved requirements
+- Clarification of register status inconsistencies
+- Receptionist introductions
+- Confirmation of project milestones
 
 ## Next Steps
 
-Review the BRD, update the questions with exact
-section references and obtain client clarification.
+- Share the revised clarification questions with the client.
+- Record client responses and agreed business rules.
+- Incorporate confirmed requirements into research and design.
 
 ## Status
 
-Preliminary draft prepared.
-Awaiting client documentation.
+BRD review completed.
+Client clarification questions prepared.
+Client confirmation pending.
+
+## Confidentiality
+
+Client documents, appointment records and confidential
+research materials are maintained in the restricted
+project repository.
