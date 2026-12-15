@@ -27,12 +27,12 @@ Each row represents one initial interview. **Pending** means the selection still
 
 | Code | Form date | Typed initials present | Participation | Written notes | Anonymous quotations |
 | --- | --- | --- | --- | --- | --- |
-| P01 | 12 Dec 2026 | Yes | Pending | Pending | Pending |
-| P02 | 12 Dec 2026 | Yes | Pending | Pending | Pending |
-| P03 | 13 Dec 2026 | Yes | Pending | Pending | Pending |
-| P04 | 13 Dec 2026 | Yes | Pending | Pending | Pending |
-| R01 | 14 Dec 2026 | Yes | Pending | Pending | Pending |
-| R02 | 14 Dec 2026 | Yes | Pending | Pending | Pending |
+| P01 | 12 Dec 2026 | Yes | Yes | Completed | None |
+| P02 | 12 Dec 2026 | Yes | Yes | Completed | None |
+| P03 | 13 Dec 2026 | Yes | Yes | Completed | None |
+| P04 | 13 Dec 2026 | Yes | Yes | Completed | None |
+| R01 | 14 Dec 2026 | Yes | Yes | Completed | None |
+| R02 | 14 Dec 2026 | Yes | Yes | Completed | None |
 
 ## Verification and privacy
 
