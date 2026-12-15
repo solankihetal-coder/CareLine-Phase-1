@@ -1,63 +1,65 @@
 # Task 02 — Business Requirements and Client Clarifications
 
+**CareLine Phase 1 · Week 01 · Revised 14 December 2026**  
+**Researchers** — Hetal Solanki and Anish Prajapati
+
+**Status** — We reviewed the Business Requirements Document (BRD v1.0), four weeks of appointment records, the token slip and the appointment diary. We documented 15 questions. Delivery of the revised list and client decisions remain unconfirmed.
+
 ## Objective
 
-Understand the client's business requirements, identify
-unresolved requirements and prepare structured clarification
-questions before proceeding with research and design.
+Identify what would help patients book independently, attend or cancel on time, and understand their place in a shared queue. Reception staff also need to manage phone bookings, walk-ins and doctor delays from the same daily list.
 
-## Work Completed
+The research must investigate why the earlier booking app saw limited use. The appointment register alone cannot explain why people chose one booking method over another.
 
-- Reviewed the Business Requirements Document (BRD v1.0).
-- Reviewed the four-week appointment register.
-- Examined existing front-desk documentation.
-- Identified six explicit open points from Section 15.
-- Prepared nine additional clarification questions.
-- Mapped all 15 questions to their respective BRD sections.
-- Documented outstanding dependencies and decisions.
+## Open points from BRD Section 15
 
-## Areas Covered
+Each row corresponds to one open point. The question IDs match the team’s clarification log. All 15 questions remain open in the log.
 
-- Appointment booking and account requirements
-- Cancellation and rescheduling
-- Queue management and waiting time
-- Follow-up appointments
-- No-show management
-- Register data inconsistencies
-- Family member bookings
-- Doctor delay communication
-- Previous application adoption
-- Receptionist recruitment
+| ID | BRD reference | Question for the client |
+| --- | --- | --- |
+| Q1 | §15 point 1, §7.5 R15 | Should waiting patients see their queue position, an estimated time range or both? |
+| Q2 | §15 point 2, §7.5 R16 | When a booked patient arrives on time and a walk-in is already waiting, who goes next? |
+| Q3 | §15 point 3, §7.4 R14 | Where should a patient returning for an eligible free follow-up join the queue? |
+| Q4 | §15 point 4, §7.4 R12 | Must patients create an account, or can they book using a phone number alone? |
+| Q5 | §15 point 5 | What consequences, if any, should apply after a missed appointment? |
+| Q6 | §15 point 6, §8 | How should we classify a blank appointment status, especially when the register contains a consultation time? |
 
-## Deliverables
+## Additional questions from the register and front-desk forms
 
-- Open Points & Client Clarifications document
-- BRD section-wise question mapping
-- Client clarification and submission record
+| ID | BRD reference | Question for the client |
+| --- | --- | --- |
+| Q7 | §8 | Does the status “OK” mean the patient was seen? |
+| Q8 | §8 | Which entry takes precedence when the status indicates a completed visit but the reception note says the patient left before being seen? |
+| Q9 | §8, §11 rule 1 | The register contains no Sunday entries. Were the clinics in the sample closed on Sundays, or are records missing? |
+| Q10 | §9, appointment diary p. 2 | When may reception staff book two patients into the same time slot? |
 
-## Pending Dependencies
+**First priority — Q6.** Until the client clarifies blank statuses, we will count them separately as unknown. Q7–Q9 also affect how we interpret completed visits and compare activity across dates.
 
-- Client confirmation of unresolved business requirements.
-- Clarification of inconsistent and missing register statuses.
-- Client-specific receptionist introductions.
-- Confirmation of revised project milestones.
-- Confirmation of the research conducted before BRD availability.
+## Additional questions about booking, communication and research
 
-## Next Steps
+| ID | BRD reference | Question for the client |
+| --- | --- | --- |
+| Q11 | §2, §4 | What feedback or usage data from the previous app can help us investigate low adoption? |
+| Q12 | §6, §10 | How should patients manage bookings for several family members who share a phone number? |
+| Q13 | §7.4 R13 | What time limits, if any, apply when changing or cancelling an appointment from a reminder? |
+| Q14 | §7.5 R17, §11 rule 6 | Who should record a doctor’s delay and notify patients already waiting and those still on their way? |
+| Q15 | §14 | When can the team speak with the two receptionists the client offered to introduce? |
 
-- Obtain responses to the documented clarification questions.
-- Record confirmed business rules and client decisions.
-- Incorporate client feedback into ongoing research and design.
-- Address additional research gaps through supplementary interviews.
+## Submission and decision record
 
-## Status
+| Milestone | Status |
+| --- | --- |
+| Day 3 submission | Missed. The client BRD and contact were unavailable at the deadline. The team recorded the delay in the 10 December draft. |
+| Revised list, 14 December | Six BRD open points and nine follow-up questions prepared with section references. |
+| Delivery through the Team Workspace | Unconfirmed. Check the message history and send the revised list if it is still outstanding. Record the actual send date. |
+| Client decisions | No decisions recorded yet. Track each reply by question ID, date and effect on the research or design. |
 
-BRD review and requirement analysis completed.
-All 15 clarification questions documented.
-Client-specific validation and confirmation pending.
+Two programme questions remain for LogicVeda. Confirm which milestone dates apply and how the [initial interviews](../Week-02/Task-01-User-Research.md) conducted before the BRD and register arrived will count towards the research requirements.
 
-## Confidentiality
+## Task 02 acceptance checklist
 
-Client documents, appointment records and confidential
-research materials are maintained in the restricted
-project repository.
+- [x] Documented each of the six BRD open points as a separate question.
+- [x] Referenced the relevant BRD section for every question.
+- [ ] Sent the list to the client contact through the Team Workspace by Day 3. The deadline was missed as recorded above.
+
+The original BRD, patient records, front-desk forms and private correspondence remain in the restricted workspace.
