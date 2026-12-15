@@ -17,21 +17,21 @@ Each row corresponds to one open point. The question IDs match the team’s clar
 
 | ID | BRD reference | Question for the client |
 | --- | --- | --- |
-| Q1 | §15 point 1, §7.5 R15 | Should waiting patients see their queue position, an estimated time range or both? |
-| Q2 | §15 point 2, §7.5 R16 | When a booked patient arrives on time and a walk-in is already waiting, who goes next? |
-| Q3 | §15 point 3, §7.4 R14 | Where should a patient returning for an eligible free follow-up join the queue? |
-| Q4 | §15 point 4, §7.4 R12 | Must patients create an account, or can they book using a phone number alone? |
-| Q5 | §15 point 5 | What consequences, if any, should apply after a missed appointment? |
-| Q6 | §15 point 6, §8 | How should we classify a blank appointment status, especially when the register contains a consultation time? |
+| Q1 | 15 point 1, 7.5 R15 | Should waiting patients see their queue position, an estimated time range or both? |
+| Q2 | 15 point 2, 7.5 R16 | When a booked patient arrives on time and a walk-in is already waiting, who goes next? |
+| Q3 | 15 point 3, 7.4 R14 | Where should a patient returning for an eligible free follow-up join the queue? |
+| Q4 | 15 point 4, 7.4 R12 | Must patients create an account, or can they book using a phone number alone? |
+| Q5 | 15 point 5 | What consequences, if any, should apply after a missed appointment? |
+| Q6 | 15 point 6, 8 | How should we classify a blank appointment status, especially when the register contains a consultation time? |
 
 ## Additional questions from the register and front-desk forms
 
 | ID | BRD reference | Question for the client |
 | --- | --- | --- |
-| Q7 | §8 | Does the status “OK” mean the patient was seen? |
-| Q8 | §8 | Which entry takes precedence when the status indicates a completed visit but the reception note says the patient left before being seen? |
-| Q9 | §8, §11 rule 1 | The register contains no Sunday entries. Were the clinics in the sample closed on Sundays, or are records missing? |
-| Q10 | §9, appointment diary p. 2 | When may reception staff book two patients into the same time slot? |
+| Q7 | 8 | Does the status “OK” mean the patient was seen? |
+| Q8 | 8 | Which entry takes precedence when the status indicates a completed visit but the reception note says the patient left before being seen? |
+| Q9 | 8, 11 rule 1 | The register contains no Sunday entries. Were the clinics in the sample closed on Sundays, or are records missing? |
+| Q10 | 9, appointment diary p. 2 | When may reception staff book two patients into the same time slot? |
 
 **First priority — Q6.** Until the client clarifies blank statuses, we will count them separately as unknown. Q7–Q9 also affect how we interpret completed visits and compare activity across dates.
 
@@ -39,11 +39,11 @@ Each row corresponds to one open point. The question IDs match the team’s clar
 
 | ID | BRD reference | Question for the client |
 | --- | --- | --- |
-| Q11 | §2, §4 | What feedback or usage data from the previous app can help us investigate low adoption? |
-| Q12 | §6, §10 | How should patients manage bookings for several family members who share a phone number? |
-| Q13 | §7.4 R13 | What time limits, if any, apply when changing or cancelling an appointment from a reminder? |
-| Q14 | §7.5 R17, §11 rule 6 | Who should record a doctor’s delay and notify patients already waiting and those still on their way? |
-| Q15 | §14 | When can the team speak with the two receptionists the client offered to introduce? |
+| Q11 | 2, 4 | What feedback or usage data from the previous app can help us investigate low adoption? |
+| Q12 | 6, 10 | How should patients manage bookings for several family members who share a phone number? |
+| Q13 | 7.4 R13 | What time limits, if any, apply when changing or cancelling an appointment from a reminder? |
+| Q14 | 7.5 R17, 11 rule 6 | Who should record a doctor’s delay and notify patients already waiting and those still on their way? |
+| Q15 | 14 | When can the team speak with the two receptionists the client offered to introduce? |
 
 ## Submission and decision record
 
@@ -60,6 +60,6 @@ Two programme questions remain for LogicVeda. Confirm which milestone dates appl
 
 - [x] Documented each of the six BRD open points as a separate question.
 - [x] Referenced the relevant BRD section for every question.
-- [ ] Sent the list to the client contact through the Team Workspace by Day 3. The deadline was missed as recorded above.
+- [ ] Sent the list to the client contact through the Team Workspace by Day 3.
 
 The original BRD, patient records, front-desk forms and private correspondence remain in the restricted workspace.
