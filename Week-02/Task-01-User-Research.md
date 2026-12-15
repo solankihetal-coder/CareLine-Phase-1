@@ -1,64 +1,45 @@
 # Task 01 — User Research
 
+**Week 02 · CareLine Phase 1 · 12–14 December 2026**
+
+We completed six phone interviews totalling 120 minutes. The initial interviews covered 65 questions across all sessions. We prepared 17 additional questions after reviewing the client brief and register. Follow-up sessions are pending.
+
 ## Objective
 
-Understand how patients and front-desk staff manage
-healthcare appointments, cancellations, arrivals and
-waiting queues.
+Understand how patients choose a booking method, manage appointment changes and know when it is their turn. Explore how front-desk staff handle bookings, arrivals and delays during busy periods.
 
-## Work Completed
+## Interview log
 
-- Recruited six interview participants.
-- Conducted four patient interviews across two age groups.
-- Conducted two interviews with front-desk experience.
-- Assigned unique participant codes.
-- Documented interview responses.
-- Prepared a centralised interview log.
+Four patients took part across two age groups. Three were aged 18–34 and one was aged 35 or older. Both staff participants had front-desk experience.
 
-## Participant Distribution
+| Code | Role | Date | Minutes | Initial questions | Planned follow-ups |
+| --- | --- | --- | ---: | ---: | ---: |
+| P01 | Patient | 12 Dec 2026 | 20 | 10 | 2 |
+| P02 | Patient | 12 Dec 2026 | 20 | 10 | 2 |
+| P03 | Patient | 13 Dec 2026 | 15 | 9 | 3 |
+| P04 | Patient | 13 Dec 2026 | 15 | 9 | 3 |
+| R01 | Front-desk support | 14 Dec 2026 | 25 | 12 | 5 |
+| R02 | Receptionist | 14 Dec 2026 | 25 | 15 | 2 |
+| **Total** | **6 interviews** | | **120** | **65** | **17** |
 
-| Participant Group | Count |
-|---|---:|
-| Patients aged 18–34 | 3 |
-| Patients aged 35 and above | 1 |
-| Front-desk staff | 2 |
-| Total | 6 |
+## Preliminary observations
 
-## Research Areas
+These summaries paraphrase individual accounts. The references point to the coded interview notes.
 
-- Appointment booking behaviour
-- Digital booking preferences
-- Appointment confirmation
-- Cancellation and rescheduling
-- Queue management
-- Doctor availability and delays
-- Receptionist workload
+- **Booking forms.** P01 suggested asking fewer questions and reducing the number of form fields. We can test which details patients need to provide to complete a booking. (P01, additional feedback)
+- **Phone and online booking.** P02 usually called reception but valued being able to check available slots online. P03 found it easier to follow a receptionist’s questions than to choose among several online options. (P02 Q1–2, P03 Q9)
+- **Changes to plans.** P03 described calling reception to cancel when unexpected work prevented a visit. (P03 Q5)
+- **Knowing when to expect a turn.** P04 said a token display helped them judge how many people were ahead. R01 described repeated questions about queue position. (P04 Q6, R01 Q8–9)
+- **Reception workload.** R02 described balancing calls, registrations and patient enquiries while doctor delays made waiting times hard to predict. (R02 Q11–13)
 
-## Preliminary Observations
+## Research records
 
-- Some participants preferred telephone booking
-  because receptionists guided them through the process.
-- Multiple booking options created confusion for
-  some participants.
-- Visible token information helped participants
-  understand their waiting position.
-- Front-desk staff reported difficulty managing
-  simultaneous enquiries and registrations.
+The restricted research repository holds the interview log in **03 - User Research** and individual coded records in **Interview notes**. Consent records are tracked separately under Task 02.
 
-## Deliverables
+## Research limits and next steps
 
-- User Research document
-- Participant interview log
-- Individual coded interview notes
+We conducted the initial interviews before receiving the client’s Business Requirements Document (BRD) and appointment register. These interviews alone cannot explain why the previous booking app saw limited use.
 
-## Pending Activities
-
-- Complete interview session metadata.
-- Confirm acceptance of interviews conducted before
-  receiving the client-specific documentation.
-- Conduct supplementary research where required.
-
-## Status
-
-Six interviews completed.
-Documentation and client-specific validation in progress.
+- Confirm with LogicVeda how the initial sessions will count towards the research requirements.
+- Once approved, use the supplementary questions to explore missed visits, family bookings, language preferences, digital booking barriers and queue rules.
+- Record follow-up dates and responses separately in each participant’s existing notes.
