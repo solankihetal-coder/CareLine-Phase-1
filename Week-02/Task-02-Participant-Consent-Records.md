@@ -1,36 +1,52 @@
 # Task 02 — Participant Consent Records
 
-**Week 02 · CareLine Phase 1 · 12–14 December 2026**
+**CareLine Phase 1 · Week 02 · 12–14 December 2026**  
+**Researchers** — Hetal Solanki and Anish Prajapati
 
-## Objective
+**Six of six interviews have a dated, initialled consent form.** Each participant code and date matches the [Task 01 interview log](./Task-01-User-Research.md). The team reported agreement, but the exported forms leave the individual selections unclear. Verification remains open.
 
-Document each participant’s choices about taking part, written notes and anonymous quotations while protecting their identity.
+## Consent process
 
-## Work completed
+The form explained that the study covers healthcare appointment booking, changes, cancellations and arrivals. Participants could ask questions, skip a question or stop at any time. The team planned to take written notes without recording audio or video.
 
-- Matched six initialled consent forms to the [Task 01 interview log](./Task-01-User-Research.md) using participant codes and dates.
-- Prepared coded review copies without participant names, initials or exact ages.
-- Checked that the forms explain voluntary participation, the right to stop and the plan to take written notes without audio or video recording.
+The form asked participants to choose **Yes** or **No** separately for each statement.
 
-## Record summary
+| Permission | Statement on the form | Required for the interview? |
+| --- | --- | --- |
+| Participation | I freely agree to take part in this interview. | Yes |
+| Written notes | I agree to the researchers taking written notes. | Yes |
+| Anonymous quotations | I agree to anonymous quotes from my interview being used in the project report and presentation. | No |
 
-| Form date | Participant codes | Records | Interview dates match |
-| --- | --- | ---: | --- |
-| 12 Dec 2026 | P01, P02 | 2 | Yes |
-| 13 Dec 2026 | P03, P04 | 2 | Yes |
-| 14 Dec 2026 | R01, R02 | 2 | Yes |
-| **Total** | **6 participants** | **6** | **6 of 6** |
+Participants could decline quotations and still take part. The written confirmation read as follows.
 
-## Consent verification
+> I have read this form or had it read to me. I have had a chance to ask questions. My answers above reflect my choices.
 
-The team reported agreement. In all six Word exports, “Yes” appears crossed out and both choices appear as bullets. The exports alone do not reliably show which boxes participants selected.
+## Consent register
 
-Check each original Google Doc and record the three decisions separately in the **Consent Checks** table in **03 - User Research**. If a selection remains unclear, confirm it with the participant and record the actual confirmation date. Use direct quotations only when the participant approved anonymous quotation and the exact wording is documented.
+Each row represents one initial interview. **Pending** means the selection still needs verification. It does not indicate refusal.
 
-## Deliverables and privacy
+| Code | Form date | Typed initials present | Participation | Written notes | Anonymous quotations |
+| --- | --- | --- | --- | --- | --- |
+| P01 | 12 Dec 2026 | Yes | Pending | Pending | Pending |
+| P02 | 12 Dec 2026 | Yes | Pending | Pending | Pending |
+| P03 | 13 Dec 2026 | Yes | Pending | Pending | Pending |
+| P04 | 13 Dec 2026 | Yes | Pending | Pending | Pending |
+| R01 | 14 Dec 2026 | Yes | Pending | Pending | Pending |
+| R02 | 14 Dec 2026 | Yes | Pending | Pending | Pending |
 
-The **Participant Consent Records** folder contains the forms. Keep initialled originals restricted to the research team. Share coded evidence through the authorised review channel. GitHub contains only this summary.
+## Verification and privacy
 
-## Status
+In all six Word exports, both choices appear as bullets and “Yes” has a line through it. The initials confirm that each form contains a written acknowledgement, but they do not resolve which options were selected.
 
-All six forms are accounted for. Verification of the individual selections is pending.
+The next step is to check the three choices against each original form. If a choice remains unclear, ask the participant to clarify and record the actual confirmation date separately. Use a quotation only after confirming permission and checking the exact wording.
+
+The research team keeps the initialled forms separate from the coded review copies. The copies omit participant names, initials and exact ages. This GitHub register excludes signed forms, contact details and medical information.
+
+## Task 02 acceptance checklist
+
+- [x] A dated form with typed initials exists for each of the six interviews.
+- [x] The review copies and register identify participants by code.
+- [x] All six form dates match the corresponding interview dates.
+- [ ] Verify that each participant agreed to take part and allow written notes.
+
+Quote permission is optional and tracked separately. A participant declining quotations does not prevent completion of Task 02.
