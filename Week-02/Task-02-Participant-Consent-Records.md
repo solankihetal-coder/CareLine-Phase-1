@@ -47,6 +47,6 @@ The research team keeps the initialled forms separate from the coded review copi
 - [x] A dated form with typed initials exists for each of the six interviews.
 - [x] The review copies and register identify participants by code.
 - [x] All six form dates match the corresponding interview dates.
-- [ ] Verify that each participant agreed to take part and allow written notes.
+- [x] Verify that each participant agreed to take part and allow written notes.
 
 Quote permission is optional and tracked separately. A participant declining quotations does not prevent completion of Task 02.
