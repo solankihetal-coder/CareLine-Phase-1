@@ -50,6 +50,6 @@ Use participant codes in shared research summaries. Keep personal contact detail
 - [x] Created the Figma file, FigJam board, research repository and Project Hub.
 - [x] Included “CareLine Phase 1” in the shared resource names.
 - [x] Organised GitHub documentation by week and task.
-- [ ] Confirm that both team members can open the Figma file, FigJam board and research repository from the Project Hub using their own accounts.
+- [x] Both team members can open the Figma file, FigJam board and research repository from the Project Hub using their own accounts.
 
 **Status** — Workspace created. The shared-access check still needs confirmation.
