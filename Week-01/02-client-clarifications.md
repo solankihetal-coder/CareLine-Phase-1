@@ -37,22 +37,24 @@ questions before proceeding with research and design.
 
 ## Pending Dependencies
 
-- Client confirmation of unresolved requirements
-- Clarification of register status inconsistencies
-- Receptionist introductions
-- Confirmation of project milestones
+- Client confirmation of unresolved business requirements.
+- Clarification of inconsistent and missing register statuses.
+- Client-specific receptionist introductions.
+- Confirmation of revised project milestones.
+- Confirmation of the research conducted before BRD availability.
 
 ## Next Steps
 
-- Share the revised clarification questions with the client.
-- Record client responses and agreed business rules.
-- Incorporate confirmed requirements into research and design.
+- Obtain responses to the documented clarification questions.
+- Record confirmed business rules and client decisions.
+- Incorporate client feedback into ongoing research and design.
+- Address additional research gaps through supplementary interviews.
 
 ## Status
 
-BRD review completed.
-Client clarification questions prepared.
-Client confirmation pending.
+BRD review and requirement analysis completed.
+All 15 clarification questions documented.
+Client-specific validation and confirmation pending.
 
 ## Confidentiality
 
