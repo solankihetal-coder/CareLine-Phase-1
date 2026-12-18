@@ -91,6 +91,19 @@ Reception marks arrival in one action. Walk-ins join the same queue while the do
 
 **D1** groups visits by doctor with Booked, Arrived, Being seen, Done and Not come states. Keep cancellations separate. Staff can book by phone through **D2**, mark arrivals or add walk-ins through **D3**, and update delays through **D4**. Each action returns to the same doctor’s list. Keep core actions usable with one hand.
 
+## Proposed enhancement — Optional booking help
+
+**[Q16](../Week-01/02-client-clarifications.md#q16--optional-ai-assisted-booking) · Client approval pending.** The current sitemap, flows and prototype remain unchanged. [Interview evidence and test plan](./Task-01-Research-Synthesis.md#research-opportunity--guided-booking)
+
+If approved, test a dismissible **Help me book** option on Home and B1–B3 using fictional data.
+
+- Offer one step at a time in Hindi or English. Let patients exit without losing their selections or switch to phone support through T.
+- Use verified clinic information. Refer uncertain availability to reception and give no medical advice.
+- Keep names and phone numbers in the booking form and out of the conversation. Only the patient can confirm a booking, change or cancellation.
+- Keep all four tasks available without AI. Check that patients can exit assistance and identify their confirmed visit on B4.
+
+An AI-first service across the full appointment journey remains a separate option for future evaluation.
+
 ## Research and review
 
 | Evidence | Design response to test |
