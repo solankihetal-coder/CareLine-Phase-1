@@ -69,6 +69,14 @@ This map combines experiences across participants. Changing plans is an optional
 | Arrive | Find a place in the queue. | Patients ask who is ahead. A visible token helped one patient estimate the wait. | [R01-Q08](../Week-02/Task-03-Interview-Notes.md#r01) · [P04-Q06](../Week-02/Task-03-Interview-Notes.md#p04) | Explain how booked arrivals and walk-ins enter the shared queue. |
 | Wait | Check progress during delays. | Patients fear missing their turn. Staff cannot always predict an exact time. | [R01-Q09](../Week-02/Task-03-Interview-Notes.md#r01) · [R02-Q11](../Week-02/Task-03-Interview-Notes.md#r02) | Show the current token, a wait range and when it was updated. |
 
+## Research opportunity — Guided booking
+
+P03 suggested an AI assistant that asks for booking details one step at a time (P03-Q08). The same participant found phone booking easier because reception staff guided the conversation, while too many online options made the next step unclear (P03-Q09).
+
+One suggestion gives us a reason to test guidance. It cannot establish wider demand for AI or explain the low adoption of the 2024 app.
+
+If the client approves [Q16](../Week-01/02-client-clarifications.md#q16--optional-ai-assisted-booking), compare plain instructions with optional AI guidance on the same booking task using sample data. Record completion without staff help, errors, requests for help and whether participants can explain which visit they booked.
+
 ## Decisions still open
 
 - Ask the client how booked patients and walk-ins should be ordered when they arrive together. Confirm what reception should tell patients when the doctor is late.
